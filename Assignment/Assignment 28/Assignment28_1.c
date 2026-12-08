@@ -1,3 +1,13 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   Difference
+//     Description  :   Accept N number from user and diplay Difference between  sum of even and odd numbers
+//     Input        :   10  11  22  35  66
+//     Output       :   35
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 

@@ -1,3 +1,13 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   Frequency
+//     Description  :   Accept N numbers from user and find 11 is present or not  
+//     Input        :   10  11  20  35  66  35
+//     Output       :   11 is Present
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 

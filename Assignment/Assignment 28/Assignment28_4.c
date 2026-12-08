@@ -1,3 +1,13 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   Display
+//     Description  :   Accept N number from user and diplay Number divisible by 5 and 3
+//     Input        :   10  11  22  35  66
+//     Output       :   35
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 
@@ -5,7 +15,7 @@ void Display(int Arr[], int iLength)
 {
     int iCnt = 0;
 
-    printf("Numbers Even and Divisible by 5 : \n");
+    printf("Numbers Divisible by 5  and 3: \n");
     for(iCnt = 0; iCnt  < iLength; iCnt++)
     {
         if((Arr[iCnt] % 5 == 0) && (Arr[iCnt] % 3 == 0))

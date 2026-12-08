@@ -1,3 +1,14 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   Check
+//     Description  :   Accept N numbers and number from user and check given number is present or not
+//     Input        :   10  11  20  35  14  35
+//     Input        :   11
+//     Output       :   11 is present
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 

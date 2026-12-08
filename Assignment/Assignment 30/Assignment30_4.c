@@ -1,3 +1,15 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   Range
+//     Description  :   Accept N numbers and number from user and print number between range 
+//     Input        :   10  11  20  35  66  35
+//     Input        :   30
+//     Input        :   70
+//     Output       :   35  66  35
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 

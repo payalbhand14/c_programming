@@ -1,3 +1,13 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   Display
+//     Description  :   Accept N number from user and diplay Number divisible by 5 and even 
+//     Input        :   10  11  20  35  66  30
+//     Output       :   20  30
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 

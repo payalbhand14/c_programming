@@ -1,3 +1,13 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   Frequency
+//     Description  :   Accept N number from user and return even and odd number frequence 
+//     Input        :   10  11  20  35  66  30
+//     Output       :   2
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 

@@ -1,3 +1,14 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   firstOcc
+//     Description  :   Accept N numbers and number from user and first occurance of number
+//     Input        :   10  11  20  35  11  35
+//     Input        :   11
+//     Output       :   1
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 

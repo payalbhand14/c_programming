@@ -1,3 +1,13 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   CountEven
+//     Description  :   Accept N number from user and return even number count 
+//     Input        :   10  11  20  35  66  30
+//     Output       :   4
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 

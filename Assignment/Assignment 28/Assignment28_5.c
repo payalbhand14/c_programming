@@ -1,3 +1,14 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   Display
+//     Description  :   Accept N number from user and diplay multiples of 11
+//     Input        :   10  11  22  34  66
+//     Output       :   11  22  66
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
+
 #include<stdio.h>
 #include<stdlib.h>
 

@@ -1,3 +1,13 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   Product
+//     Description  :   Accept N numbers and number from user and return product of odd number 
+//     Input        :   10  11  20  32  66  3
+//     Input        :   33
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 

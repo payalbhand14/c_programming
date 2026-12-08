@@ -1,3 +1,13 @@
+///////////////////////////////////////////////////////
+//     Funtion name :   Frequency
+//     Description  :   Accept N number from user and return count of 11 
+//     Input        :   10  11  20  35  66  30
+//     Output       :   1
+//     Author       :   Payal Machhindra Bhand
+//     Date         :   08/12/2026
+// 
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 
